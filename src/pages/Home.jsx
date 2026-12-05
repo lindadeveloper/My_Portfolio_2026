@@ -3,7 +3,7 @@ import {
   FaHtml5,
   FaCss3Alt,
   FaReact,
-  FaNodeJs,
+  FaNode,
   FaGitAlt,
   FaPython,
   FaFigma,
@@ -14,8 +14,11 @@ import {
 } from "react-icons/fa";
 import { Mail } from "lucide-react";
 import { MdDownload } from "react-icons/md";
+import { SiExpress, SiTypescript, SiFirebase } from "react-icons/si";
 import { RiJavascriptFill } from "react-icons/ri";
 import { DiPhotoshop, DiIllustrator } from "react-icons/di";
+import { TbApi } from "react-icons/tb";
+import { PiFileSqlFill } from "react-icons/pi";
 import { FaWebflow } from "react-icons/fa6";
 import BudgetApp from "/assets/BudgetApp.png";
 import Linda2026 from "../../public/assets/Linda2026.pdf";
@@ -66,10 +69,10 @@ export default function Home() {
             </div>
           </div>
           <p className="p1-home">
-            I'm a <span className="em-text">Front-End Developer</span> who
-            builds responsive, user-centered interfaces that are intuitive,
-            accessible, and effective. I focus on writing clean, maintainable
-            code, designing scalable systems, and crafting seamless digital
+            I'm a <span className="em-text">Web Developer</span> who builds
+            responsive, user-centered interfaces that are intuitive, accessible,
+            and effective. I focus on writing clean, maintainable code,
+            designing scalable systems, and crafting seamless digital
             experiences that balance usability, performance, and accessibility.
             I am available for full-time roles and freelance projects.
           </p>
@@ -105,10 +108,10 @@ export default function Home() {
               <FaReact className="stack-icons" />
               <span>React</span>
             </i>
-            {/* <i className="icon-btn">
-              <FaNodeJs className="stack-icons" />
-              <span>Node.js</span>
-            </i> */}
+            <i className="icon-btn">
+              <SiTypescript className="stack-icons" />
+              <span>TypeScript</span>
+            </i>
             <i className="icon-btn">
               <FaPython className="stack-icons" />
               <span>Python</span>
@@ -138,7 +141,7 @@ export default function Home() {
             <i className="icon-btn">
 >>>>>>> Stashed changes
               <span>More to come...</span>
-            </i>
+            </i> */}
           </div>
           <h3>Tools</h3>
           <div className="icon-container">
