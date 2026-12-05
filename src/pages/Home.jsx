@@ -114,6 +114,29 @@ export default function Home() {
               <span>Python</span>
             </i>
             <i className="icon-btn">
+<<<<<<< Updated upstream
+=======
+              <TbApi className="stack-icons" />
+              <span>REST API</span>
+            </i>
+            <i className="icon-btn">
+              <FaNode className="stack-icons" />
+              <span>Node.js</span>
+            </i>
+            <i className="icon-btn">
+              <SiExpress className="stack-icons" />
+              <span>Express.js</span>
+            </i>
+            <i className="icon-btn">
+              <PiFileSqlFill className="stack-icons" />
+              <span>SQL</span>
+            </i>
+            <i className="icon-btn">
+              <SiFirebase className="stack-icons" />
+              <span>Firebase</span>
+            </i>
+            <i className="icon-btn">
+>>>>>>> Stashed changes
               <span>More to come...</span>
             </i>
           </div>
