@@ -117,8 +117,6 @@ export default function Home() {
               <span>Python</span>
             </i>
             <i className="icon-btn">
-<<<<<<< Updated upstream
-=======
               <TbApi className="stack-icons" />
               <span>REST API</span>
             </i>
@@ -138,8 +136,7 @@ export default function Home() {
               <SiFirebase className="stack-icons" />
               <span>Firebase</span>
             </i>
-            <i className="icon-btn">
->>>>>>> Stashed changes
+            {/* <i className="icon-btn">
               <span>More to come...</span>
             </i> */}
           </div>
