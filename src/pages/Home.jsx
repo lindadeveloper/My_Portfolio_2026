@@ -14,7 +14,7 @@ import {
 } from "react-icons/fa";
 import { Mail } from "lucide-react";
 import { MdDownload } from "react-icons/md";
-import { SiExpressdotcom, SiTypescript, SiFirebase } from "react-icons/si";
+import { SiExpress, SiTypescript, SiFirebase } from "react-icons/si";
 import { RiJavascriptFill } from "react-icons/ri";
 import { DiPhotoshop, DiIllustrator } from "react-icons/di";
 import { TbApi } from "react-icons/tb";
@@ -125,7 +125,7 @@ export default function Home() {
               <span>Node.js</span>
             </i>
             <i className="icon-btn">
-              <SiExpressdotcom className="stack-icons" />
+              <SiExpress className="stack-icons" />
               <span>Express.js</span>
             </i>
             <i className="icon-btn">
