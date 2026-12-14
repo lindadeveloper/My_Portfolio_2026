@@ -119,7 +119,7 @@ export default function Home() {
             </i>
             <i className="icon-btn">
               <RiTailwindCssFill className="stack-icons" />
-              <span>Tailwind</span>
+              <span>Tailwind CSS</span>
             </i>
             <i className="icon-btn">
               <SiTypescript className="stack-icons" />
