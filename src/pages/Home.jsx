@@ -15,7 +15,11 @@ import {
 import { Mail } from "lucide-react";
 import { MdDownload } from "react-icons/md";
 import { SiExpress, SiTypescript, SiFirebase } from "react-icons/si";
-import { RiJavascriptFill } from "react-icons/ri";
+import {
+  RiJavascriptFill,
+  RiNextjsFill,
+  RiTailwindCssFill,
+} from "react-icons/ri";
 import { DiPhotoshop, DiIllustrator } from "react-icons/di";
 import { TbApi } from "react-icons/tb";
 import { PiFileSqlFill } from "react-icons/pi";
@@ -110,6 +114,14 @@ export default function Home() {
               <span>React</span>
             </i>
             <i className="icon-btn">
+              <RiNextjsFill className="stack-icons" />
+              <span>Next.js</span>
+            </i>
+            <i className="icon-btn">
+              <RiTailwindCssFill className="stack-icons" />
+              <span>Tailwind</span>
+            </i>
+            <i className="icon-btn">
               <SiTypescript className="stack-icons" />
               <span>TypeScript</span>
             </i>
@@ -137,9 +149,6 @@ export default function Home() {
               <SiFirebase className="stack-icons" />
               <span>Firebase</span>
             </i>
-            {/* <i className="icon-btn">
-              <span>More to come...</span>
-            </i> */}
           </div>
           <h3>Tools</h3>
           <div className="icon-container">
